@@ -1,0 +1,33 @@
+# Environment and virtualenv
+.env
+venv/
+.venv/
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+*.temp
+
+# Testing and cache
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Project specific
+data/
+logs/
+output/
+test_output/
+score.json
+
+# OS
+.DS_Store
+Thumbs.db
